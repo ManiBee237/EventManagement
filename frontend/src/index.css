@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+
+@theme {
+  /* brand palette */
+  --color-brand-good: #02c39a;
+  --color-brand-moderate: #f0f3bd;
+  --color-brand-bad: #f28482;
+  /* surface & text */
+  --color-panel: #0b1320;
+  --color-ink: #d8e0f0;
+  --color-subtle: #8ea0c8;
+  /* radius & shadows */
+  --radius-xl2: 1.25rem;
+  --shadow-soft: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-panel text-ink;
+}
+
+
+@layer components {
+  .input {
+    @apply w-full rounded-xl bg-[#0e1830] border border-[#1f2a44] px-3 py-2 text-sm placeholder:opacity-60;
+  }
+
+  .label {
+    @apply text-xs text-subtle mb-1 block;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium shadow-[var(--shadow-soft)] bg-brand-good text-black hover:opacity-90 transition;
+  }
+
+  .card {
+    @apply rounded-2xl bg-[#0f1a33] border border-[#1f2a44] p-4 shadow-[var(--shadow-soft)];
+  }
+}
+
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-panel text-ink;
+}
+
+
+/* small helpers */
+.input {
+  @apply w-full rounded-xl bg-[#0e1830] border border-[#1f2a44] px-3 py-2 text-sm placeholder:opacity-60;
+}
+
+.label {
+  @apply text-xs text-subtle mb-1 block;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium shadow-soft bg-brand-good text-black hover:opacity-90 transition;
+}
+
+.card {
+  @apply rounded-2xl bg-[#0f1a33] border border-[#1f2a44] p-4 shadow-soft;
+}
+
+
+
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-panel text-ink;
+}
+
+
+/* small helpers */
+.input {
+  @apply w-full rounded-xl bg-[#0e1830] border border-[#1f2a44] px-3 py-2 text-sm placeholder:opacity-60;
+}
+
+.label {
+  @apply text-xs text-subtle mb-1 block;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium shadow-soft bg-brand-good text-black hover:opacity-90 transition;
+}
+
+.card {
+  @apply rounded-2xl bg-[#0f1a33] border border-[#1f2a44] p-4 shadow-soft;
+}

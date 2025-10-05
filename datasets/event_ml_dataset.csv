@@ -1,0 +1,101 @@
+city,date,time_window,style,budget,capacity,indoor_outdoor,rooms,amenities,start_hour,end_hour,setup_mins,buffer_mins,staff_count,locked_vendors,invites,channel,weather,is_holiday,base_price,demand_index,days_to_event,meal_type,service_style
+Chennai,2025-11-19,evening,Hybrid,371120,380,hybrid,1,Projector|Flowers|Stage,10,15,45,20,6,StagePro,254,email,hot,1,717,0.7,314,veg,buffet
+Mumbai,2025-11-10,afternoon,Traditional,195064,125,indoor,19,AC|Lighting|Valet,13,17,60,20,30,SoundWorks|DJ Max,718,email,rainy,0,778,0.89,82,non-veg,plated
+Kolkata,2025-11-10,afternoon,Modern,255811,662,indoor,14,Parking|Lighting,8,12,90,20,13,,891,email,cold,1,1323,0.58,180,non-veg,buffet
+Mumbai,2025-11-06,afternoon,Traditional,344313,524,outdoor,4,Flowers|Parking,11,13,90,10,15,Flora Decor|DJ Max,734,email,rainy,0,631,0.59,44,non-veg,family
+Chennai,2025-10-11,evening,Hybrid,106751,952,indoor,13,Projector|Stage|Flowers,15,18,45,15,30,,279,email,rainy,1,1793,0.57,54,veg,buffet
+Kolkata,2025-12-30,afternoon,Modern,99621,938,hybrid,1,Parking,17,22,60,10,27,,405,email,cold,0,1466,0.28,250,non-veg,buffet
+Chennai,2025-11-06,morning,Traditional,490517,304,indoor,20,Valet|Parking,8,12,60,15,10,SoundWorks|StagePro,803,email,rainy,0,1925,0.66,46,mixed,buffet
+Bangalore,2025-11-14,night,Modern,213789,382,outdoor,12,Lighting|Valet|Projector|AC,11,15,30,15,12,,730,email,hot,0,1071,0.82,187,veg,family
+Hyderabad,2025-10-18,night,Traditional,279339,931,hybrid,16,Flowers,18,23,30,20,15,StagePro|SoundWorks,918,social,rainy,1,1953,0.83,36,non-veg,buffet
+Bangalore,2025-12-10,morning,Modern,60507,566,indoor,6,AC|Parking|Flowers|Stage,11,15,30,30,17,DJ Max,415,sms,cold,1,1157,0.69,277,non-veg,family
+Delhi,2025-11-24,afternoon,Traditional,272196,403,indoor,10,Valet|Stage|Parking,18,23,60,30,12,DJ Max,519,email,cold,1,673,0.77,117,mixed,plated
+Hyderabad,2025-11-07,morning,Hybrid,358200,620,indoor,7,Valet|Stage,14,18,60,10,12,DJ Max,654,social,hot,1,637,0.42,178,mixed,buffet
+Kolkata,2025-10-16,evening,Hybrid,341898,517,indoor,3,Flowers|AC|Projector,16,22,30,30,21,LightCo|Flora Decor,477,sms,rainy,0,1088,0.78,148,non-veg,family
+Bangalore,2025-12-24,afternoon,Traditional,267336,681,hybrid,13,Valet|Stage,17,20,30,30,14,StagePro,671,social,rainy,0,769,0.33,197,mixed,family
+Delhi,2025-10-15,afternoon,Hybrid,145919,199,outdoor,15,Parking|Projector,18,20,90,10,14,Flora Decor|DJ Max,522,email,hot,0,788,0.39,128,mixed,plated
+Hyderabad,2025-11-01,evening,Traditional,410064,865,hybrid,20,AC|Projector|Valet,13,18,30,10,18,StagePro,687,social,rainy,1,1729,0.9,204,veg,buffet
+Mumbai,2025-11-23,night,Traditional,323946,715,outdoor,12,Stage|Parking|Flowers|Projector,13,17,60,30,5,DJ Max,273,social,clear,1,653,0.59,55,veg,family
+Kolkata,2025-11-24,afternoon,Modern,210928,533,outdoor,14,Stage|Lighting,12,14,45,20,14,,360,sms,cold,0,1522,0.46,276,non-veg,plated
+Mumbai,2025-11-16,evening,Traditional,408273,875,hybrid,4,Parking|Projector,8,10,45,30,5,,110,sms,hot,0,1099,0.81,319,mixed,buffet
+Kolkata,2025-11-25,night,Traditional,471271,99,hybrid,11,Parking,13,19,90,30,29,Flora Decor|SoundWorks,983,sms,clear,0,1535,0.37,307,veg,family
+Kolkata,2025-10-26,afternoon,Modern,424731,587,outdoor,7,Flowers,8,12,30,10,14,Flora Decor,462,sms,clear,1,850,0.24,121,veg,family
+Hyderabad,2025-10-21,night,Traditional,449835,90,indoor,19,Parking|AC|Lighting|Stage,18,21,30,30,22,LightCo,679,social,clear,1,1872,0.39,136,non-veg,plated
+Delhi,2025-12-04,evening,Traditional,217056,847,hybrid,11,Valet|Stage|Parking|AC,10,13,30,10,14,DJ Max|StagePro,354,email,hot,1,1156,0.35,336,mixed,buffet
+Hyderabad,2025-12-27,evening,Hybrid,133319,997,outdoor,15,Valet,15,19,60,20,19,LightCo,666,social,cold,1,1420,0.35,121,veg,family
+Hyderabad,2025-11-05,night,Modern,140600,802,outdoor,10,AC,18,22,90,10,24,Flora Decor,798,sms,rainy,1,1085,0.54,66,mixed,buffet
+Hyderabad,2025-11-24,morning,Hybrid,390545,389,outdoor,4,Lighting|Parking|Flowers|AC,10,14,60,15,26,,771,sms,rainy,1,1725,0.42,270,veg,plated
+Delhi,2025-11-12,morning,Hybrid,56658,310,indoor,9,Stage|Valet,13,19,90,10,8,StagePro|DJ Max,495,sms,cold,0,697,0.32,105,non-veg,plated
+Hyderabad,2025-10-10,afternoon,Hybrid,449239,302,indoor,18,Parking,10,16,30,15,25,SoundWorks|Flora Decor,713,sms,cold,1,701,0.88,148,mixed,buffet
+Chennai,2025-12-12,morning,Hybrid,430556,200,indoor,15,Flowers|Stage|Parking|Projector,15,20,90,15,16,LightCo|SoundWorks,431,sms,hot,1,1697,0.8,214,veg,plated
+Bangalore,2025-12-04,night,Hybrid,98385,330,outdoor,17,Valet|Lighting|Projector|Parking,11,14,45,30,29,,719,social,rainy,1,1481,0.52,144,non-veg,buffet
+Bangalore,2025-12-17,afternoon,Modern,465560,943,indoor,5,Flowers|Parking|Lighting,17,19,30,15,13,,634,email,rainy,0,573,0.42,103,mixed,plated
+Chennai,2025-11-13,morning,Modern,317571,831,hybrid,16,Stage|Parking,9,14,45,10,9,,817,social,hot,0,1599,0.23,217,mixed,buffet
+Chennai,2025-12-27,night,Modern,107368,814,hybrid,4,Projector|Valet|Stage|Parking,18,20,30,15,19,,433,email,clear,1,567,0.52,278,veg,family
+Mumbai,2025-11-15,night,Modern,55453,576,outdoor,1,Projector|Flowers,18,20,30,10,16,SoundWorks|LightCo,788,social,hot,1,1911,0.8,66,mixed,family
+Chennai,2025-12-26,morning,Hybrid,90473,197,hybrid,9,Lighting|Parking,8,14,30,10,17,Flora Decor|DJ Max,788,email,clear,0,818,0.62,126,veg,family
+Delhi,2025-11-03,afternoon,Traditional,498611,950,hybrid,7,Lighting|Valet|Parking,14,20,30,15,21,,296,email,rainy,0,632,0.58,269,mixed,buffet
+Bangalore,2025-11-21,morning,Traditional,99507,575,indoor,13,AC|Lighting,13,16,90,15,8,StagePro|Flora Decor,755,social,hot,1,1198,0.38,129,mixed,family
+Kolkata,2025-12-07,night,Hybrid,143548,589,indoor,8,AC|Lighting,17,19,90,10,11,,367,email,cold,1,1336,0.62,198,veg,buffet
+Hyderabad,2025-10-13,morning,Hybrid,135597,356,indoor,3,Stage|Parking,17,21,90,20,13,Flora Decor|LightCo,807,sms,rainy,0,1129,0.76,102,mixed,buffet
+Delhi,2025-12-29,afternoon,Modern,90342,854,outdoor,19,Projector|Flowers|Valet,8,13,30,30,22,LightCo,636,social,clear,0,719,0.39,219,veg,plated
+Kolkata,2025-11-08,evening,Hybrid,297189,824,indoor,8,AC|Valet,13,18,90,15,24,DJ Max|LightCo,456,social,rainy,1,1240,0.3,86,mixed,family
+Bangalore,2025-12-10,evening,Modern,76263,325,hybrid,17,Valet|Stage|Projector|Flowers,16,19,60,15,7,SoundWorks|LightCo,266,email,cold,0,1303,0.41,198,mixed,plated
+Chennai,2025-12-15,night,Traditional,243839,257,indoor,16,Lighting|Parking|Flowers,14,17,45,30,27,StagePro,869,email,rainy,0,1107,0.77,334,mixed,family
+Chennai,2025-12-31,evening,Hybrid,118015,434,indoor,11,Lighting,9,14,60,20,23,DJ Max|SoundWorks,261,email,clear,1,850,0.33,282,non-veg,plated
+Delhi,2025-12-29,afternoon,Modern,362090,897,hybrid,3,Valet|Projector|AC|Stage,10,14,90,20,28,LightCo|SoundWorks,554,sms,clear,0,646,0.45,183,veg,plated
+Mumbai,2025-11-01,morning,Modern,227217,67,outdoor,12,Lighting|AC|Valet,17,21,30,10,24,DJ Max|StagePro,393,email,cold,0,1812,0.73,64,non-veg,family
+Hyderabad,2025-11-03,evening,Modern,70843,130,hybrid,20,Valet|AC|Lighting,15,18,30,30,20,SoundWorks,854,social,clear,0,955,0.29,60,non-veg,family
+Mumbai,2025-10-17,morning,Hybrid,198018,268,indoor,16,Valet|Parking|Projector|Flowers,17,19,90,10,12,,908,sms,cold,0,978,0.54,182,mixed,family
+Bangalore,2025-12-15,night,Traditional,489683,89,outdoor,2,Lighting|Stage|AC,9,15,90,15,30,SoundWorks,412,email,hot,1,660,0.48,128,veg,family
+Bangalore,2025-10-14,evening,Traditional,158849,71,indoor,0,Stage,18,20,45,10,13,StagePro|Flora Decor,894,social,cold,0,1879,0.74,10,veg,buffet
+Mumbai,2026-01-01,morning,Modern,66644,435,indoor,8,Flowers|Stage,9,11,60,30,29,SoundWorks|DJ Max,292,sms,clear,0,777,0.45,211,non-veg,family
+Chennai,2025-10-11,night,Traditional,311208,591,indoor,10,AC|Projector|Lighting,15,17,30,20,18,LightCo|Flora Decor,334,social,cold,0,1916,0.63,154,mixed,family
+Chennai,2025-10-26,night,Hybrid,358170,975,indoor,0,Projector|Lighting|AC,9,13,90,30,21,Flora Decor,614,email,rainy,0,1297,0.65,222,non-veg,family
+Hyderabad,2025-12-25,morning,Hybrid,362522,550,indoor,13,Valet,15,20,60,20,5,SoundWorks|DJ Max,871,social,cold,1,1117,0.35,295,veg,family
+Bangalore,2025-11-03,afternoon,Modern,329273,291,hybrid,8,Parking,9,11,60,20,13,Flora Decor,684,social,rainy,0,1348,0.36,92,non-veg,buffet
+Mumbai,2025-12-12,night,Modern,295552,847,hybrid,13,Stage|AC,13,16,90,10,25,,571,email,hot,1,1771,0.37,238,non-veg,buffet
+Chennai,2025-10-25,night,Modern,477028,224,outdoor,2,AC,8,10,60,10,14,LightCo,747,social,rainy,0,1562,0.67,41,veg,family
+Hyderabad,2025-11-10,night,Traditional,316751,957,hybrid,2,Parking|Projector|Valet,13,18,45,10,14,,490,social,rainy,1,1078,0.89,229,mixed,buffet
+Mumbai,2025-11-04,afternoon,Hybrid,401834,134,indoor,12,Projector,10,16,45,30,5,StagePro|DJ Max,969,sms,cold,0,1295,0.29,91,non-veg,buffet
+Mumbai,2025-11-18,night,Hybrid,379230,289,outdoor,2,Flowers|Projector|Valet,8,13,90,30,19,,227,email,cold,1,1124,0.66,259,non-veg,plated
+Chennai,2025-10-21,evening,Traditional,462948,979,outdoor,4,Flowers|Stage|AC,8,12,45,30,13,SoundWorks|DJ Max,327,sms,hot,1,1364,0.53,52,non-veg,family
+Chennai,2025-12-30,afternoon,Traditional,280154,754,outdoor,17,Valet|AC|Parking,9,11,30,20,19,DJ Max,100,social,hot,1,1189,0.89,305,mixed,buffet
+Chennai,2025-10-16,evening,Hybrid,198297,485,outdoor,17,AC|Projector|Valet,16,19,90,10,11,,680,social,rainy,0,1316,0.32,264,non-veg,plated
+Bangalore,2025-10-08,morning,Traditional,419709,117,outdoor,11,Parking|Lighting,15,21,90,10,8,,118,sms,hot,0,1823,0.6,216,veg,family
+Hyderabad,2025-12-29,morning,Hybrid,398365,806,indoor,13,AC|Flowers|Projector|Parking,11,14,60,15,29,SoundWorks|DJ Max,172,sms,cold,1,932,0.65,110,mixed,plated
+Mumbai,2025-12-29,afternoon,Modern,450053,661,outdoor,5,Valet|Parking|Projector|Flowers,10,16,45,20,30,,178,email,rainy,0,1741,0.34,127,veg,buffet
+Kolkata,2025-10-07,night,Traditional,159980,926,hybrid,11,Valet|AC|Flowers|Lighting,8,10,60,20,14,DJ Max|SoundWorks,715,social,hot,1,1215,0.47,279,mixed,family
+Kolkata,2025-12-30,afternoon,Modern,224983,246,hybrid,15,AC,9,11,45,10,29,,105,sms,hot,0,1134,0.29,248,veg,plated
+Delhi,2025-11-12,morning,Hybrid,374321,454,hybrid,2,AC,12,16,30,30,17,StagePro,731,sms,clear,1,846,0.23,79,mixed,plated
+Bangalore,2025-11-21,afternoon,Modern,222158,525,outdoor,10,Flowers|AC|Lighting|Valet,11,14,45,15,19,LightCo,997,email,hot,0,837,0.3,216,non-veg,buffet
+Bangalore,2025-11-06,afternoon,Hybrid,380173,466,outdoor,4,Flowers|Valet,17,21,30,20,9,,425,email,hot,1,1716,0.46,61,veg,plated
+Mumbai,2025-10-10,evening,Traditional,313778,609,hybrid,17,Valet,16,21,30,10,16,SoundWorks|LightCo,429,social,rainy,0,1511,0.31,178,veg,plated
+Hyderabad,2025-10-28,evening,Traditional,365426,744,outdoor,9,Lighting,14,16,45,20,14,,167,social,hot,1,1540,0.4,109,mixed,plated
+Hyderabad,2025-11-17,night,Traditional,264838,650,outdoor,18,Stage|Lighting|Valet|Projector,12,16,30,15,17,,495,social,hot,1,759,0.31,183,mixed,buffet
+Hyderabad,2025-11-22,afternoon,Modern,83793,451,hybrid,0,Valet|Flowers,12,17,45,10,25,StagePro|DJ Max,250,sms,hot,0,1251,0.82,231,mixed,plated
+Bangalore,2025-11-11,evening,Traditional,87316,285,hybrid,13,Valet|AC,18,24,45,15,7,SoundWorks|LightCo,247,social,cold,1,1347,0.51,296,mixed,family
+Bangalore,2025-11-27,morning,Modern,397599,303,outdoor,5,Flowers|Stage|Lighting|Parking,14,16,60,30,20,SoundWorks|LightCo,996,email,rainy,1,1917,0.53,318,non-veg,plated
+Mumbai,2025-11-09,afternoon,Hybrid,271457,317,hybrid,15,Flowers|Parking|Stage,9,13,30,15,26,SoundWorks|DJ Max,429,email,hot,1,1472,0.48,220,mixed,buffet
+Bangalore,2025-11-07,afternoon,Modern,350708,791,outdoor,9,Flowers|Lighting|Valet|AC,11,17,30,10,9,,180,email,cold,1,796,0.75,81,mixed,buffet
+Delhi,2025-11-17,afternoon,Modern,476470,747,outdoor,14,Projector|Valet|Parking|Flowers,8,10,90,20,29,,567,email,rainy,1,1766,0.75,132,non-veg,family
+Bangalore,2025-10-06,night,Modern,156762,508,hybrid,2,AC|Projector|Stage|Lighting,11,15,90,30,15,,467,sms,cold,0,857,0.44,99,veg,plated
+Mumbai,2025-11-14,evening,Traditional,348257,817,indoor,6,Parking|Projector|Valet,16,22,90,10,22,SoundWorks,349,email,clear,1,855,0.67,88,mixed,buffet
+Hyderabad,2025-10-18,morning,Modern,164174,143,hybrid,20,Stage|Valet,9,15,45,30,13,DJ Max|Flora Decor,584,sms,rainy,1,1354,0.33,104,mixed,family
+Kolkata,2025-10-26,evening,Traditional,466407,584,outdoor,9,Stage|Projector|Flowers|AC,16,21,45,30,15,Flora Decor,393,social,clear,0,1457,0.48,111,veg,buffet
+Delhi,2025-11-17,afternoon,Traditional,418195,311,indoor,15,Parking|Lighting|Flowers|Projector,8,11,90,15,7,StagePro|DJ Max,180,email,hot,0,1775,0.89,91,non-veg,family
+Bangalore,2025-12-10,evening,Modern,213905,444,outdoor,16,Flowers|Parking|AC|Valet,13,15,90,20,5,,773,sms,rainy,0,1770,0.55,330,non-veg,buffet
+Bangalore,2025-12-17,night,Modern,216438,782,indoor,2,Stage|Parking|Projector|Valet,10,12,45,15,23,LightCo|Flora Decor,387,email,cold,1,944,0.43,306,veg,family
+Delhi,2025-12-27,night,Hybrid,234118,688,hybrid,9,AC|Valet,18,20,30,15,27,LightCo,452,email,rainy,0,588,0.3,202,veg,buffet
+Kolkata,2025-11-01,night,Traditional,464840,789,hybrid,3,Parking|Valet|Projector|Stage,16,20,45,20,10,Flora Decor|LightCo,434,social,cold,1,1419,0.41,243,mixed,buffet
+Hyderabad,2025-10-21,morning,Traditional,242580,60,outdoor,20,AC|Parking,16,21,90,30,5,LightCo|SoundWorks,558,social,rainy,1,838,0.59,203,mixed,buffet
+Delhi,2025-12-20,night,Hybrid,128040,904,indoor,18,Lighting,14,20,90,15,23,,444,social,rainy,0,749,0.47,115,veg,buffet
+Kolkata,2025-12-14,evening,Hybrid,116910,621,hybrid,1,Stage,17,20,60,30,13,SoundWorks|LightCo,201,social,hot,0,1080,0.26,150,non-veg,buffet
+Chennai,2025-10-18,evening,Modern,241786,348,hybrid,16,AC|Flowers|Stage,9,12,60,20,20,StagePro|Flora Decor,985,email,rainy,1,1662,0.39,109,non-veg,plated
+Mumbai,2025-11-17,morning,Traditional,329800,612,indoor,18,Projector|Flowers|Lighting|Parking,18,20,90,10,9,,752,email,clear,1,1505,0.58,207,non-veg,family
+Chennai,2025-12-28,night,Hybrid,183643,190,indoor,16,Lighting,12,16,60,15,26,,334,sms,hot,1,1500,0.39,182,veg,family
+Hyderabad,2025-12-15,afternoon,Traditional,276606,466,indoor,1,Stage,15,17,30,20,13,SoundWorks|Flora Decor,989,sms,hot,0,1372,0.74,128,veg,buffet
+Hyderabad,2025-11-24,afternoon,Hybrid,448726,679,indoor,12,Valet|Flowers,18,22,30,15,10,LightCo,856,social,clear,1,1725,0.87,312,mixed,plated
+Chennai,2025-10-09,night,Hybrid,346593,482,hybrid,15,Valet|Projector|Flowers|Lighting,10,14,90,30,18,LightCo,693,email,cold,1,1815,0.78,159,veg,buffet
+Delhi,2025-11-21,night,Traditional,364636,894,indoor,1,Stage|Flowers,11,14,30,10,6,DJ Max,585,social,clear,1,629,0.42,73,veg,plated
+Mumbai,2025-11-27,night,Modern,222356,259,indoor,2,Valet,17,23,90,15,26,StagePro|LightCo,836,email,rainy,1,1310,0.33,62,non-veg,plated

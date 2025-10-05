@@ -1,0 +1,101 @@
+EventID,City,Venue,Vendor,Task,Guests_Invited,Guests_Expected,Ticket_BasePrice,Demand_Index,Inventory_Item,Inventory_Qty,Feedback_Text,Sentiment,Platform
+1,Mumbai,Hotel Grand,Bloom Florals,Setup,482,127,499,0.61,Desserts,379,Excellent organization.,negative,App Feedback
+2,Bangalore,Beach Resort,Studio Pixel Photography,Catering,494,212,499,0.85,Drinks,80,Average experience.,positive,Facebook
+3,Bangalore,Hotel Grand,Bloom Florals,Lighting,149,183,1499,0.52,Water Bottles,301,Average experience.,positive,Instagram
+4,Delhi,Royal Hall,Studio Pixel Photography,Stage Prep,462,224,999,0.74,Desserts,129,Great event overall.,negative,App Feedback
+5,Delhi,Hotel Grand,Elite Catering,Setup,222,139,999,0.28,Drinks,205,Parking was an issue.,neutral,Instagram
+6,Chennai,Beach Resort,Elite Catering,Catering,286,267,499,0.27,Desserts,423,Loved the decor and food!,positive,Facebook
+7,Mumbai,Hotel Grand,DJ Max,Stage Prep,388,284,499,0.54,Drinks,369,Average experience.,positive,Instagram
+8,Hyderabad,Royal Hall,Star Decorators,Setup,319,438,999,0.28,Desserts,155,Average experience.,negative,Facebook
+9,Delhi,Beach Resort,Studio Pixel Photography,Sound Check,418,104,799,0.37,Meals,283,Service was slow.,neutral,App Feedback
+10,Hyderabad,Royal Hall,Bloom Florals,Sound Check,179,419,999,0.73,Meals,403,Average experience.,negative,Facebook
+11,Bangalore,Beach Resort,Elite Catering,Sound Check,499,341,499,0.82,Water Bottles,247,Music was too loud.,neutral,App Feedback
+12,Chennai,Beach Resort,Bloom Florals,Sound Check,322,264,1299,0.24,Meals,201,Excellent organization.,neutral,Twitter
+13,Delhi,Royal Hall,Bloom Florals,Stage Prep,346,210,499,0.23,Desserts,571,Average experience.,negative,App Feedback
+14,Hyderabad,Beach Resort,Bloom Florals,Sound Check,363,341,1299,0.85,Water Bottles,401,Great event overall.,neutral,Twitter
+15,Mumbai,Beach Resort,Studio Pixel Photography,Setup,253,415,799,0.3,Desserts,427,Parking was an issue.,positive,Facebook
+16,Delhi,Hotel Grand,Bloom Florals,Sound Check,248,207,1499,0.21,Meals,139,Service was slow.,negative,Facebook
+17,Delhi,Hotel Grand,Bloom Florals,Stage Prep,395,457,999,0.44,Desserts,468,Loved the decor and food!,neutral,Twitter
+18,Chennai,Beach Resort,Elite Catering,Stage Prep,372,160,999,0.45,Meals,368,Great event overall.,negative,App Feedback
+19,Delhi,Hotel Grand,Elite Catering,Lighting,265,346,1499,0.35,Meals,597,Service was slow.,negative,App Feedback
+20,Hyderabad,City Convention Center,Bloom Florals,Stage Prep,132,218,499,0.41,Water Bottles,276,Music was too loud.,neutral,App Feedback
+21,Delhi,Beach Resort,Studio Pixel Photography,Sound Check,271,266,499,0.95,Drinks,112,Parking was an issue.,negative,Twitter
+22,Bangalore,Royal Hall,Elite Catering,Sound Check,238,227,1299,0.67,Drinks,443,Average experience.,negative,App Feedback
+23,Mumbai,Lotus Pavilion,Studio Pixel Photography,Setup,422,239,799,0.84,Meals,166,Service was slow.,negative,Twitter
+24,Delhi,City Convention Center,DJ Max,Sound Check,362,178,999,0.92,Water Bottles,453,Parking was an issue.,positive,Instagram
+25,Hyderabad,Hotel Grand,Bloom Florals,Stage Prep,366,277,499,0.77,Desserts,401,Loved the decor and food!,neutral,Facebook
+26,Bangalore,City Convention Center,Elite Catering,Lighting,364,199,799,0.38,Meals,250,Parking was an issue.,negative,Instagram
+27,Chennai,Royal Hall,DJ Max,Sound Check,228,333,999,0.53,Water Bottles,365,Average experience.,positive,App Feedback
+28,Chennai,City Convention Center,DJ Max,Sound Check,229,113,499,0.47,Meals,577,Excellent organization.,neutral,Instagram
+29,Mumbai,Hotel Grand,Elite Catering,Lighting,397,205,1499,0.72,Water Bottles,110,Parking was an issue.,neutral,Facebook
+30,Bangalore,Royal Hall,Bloom Florals,Catering,185,232,1299,0.28,Desserts,497,Loved the decor and food!,neutral,Instagram
+31,Delhi,Hotel Grand,Studio Pixel Photography,Setup,235,256,799,0.82,Desserts,221,Loved the decor and food!,positive,Twitter
+32,Bangalore,Beach Resort,Star Decorators,Sound Check,186,304,999,0.57,Water Bottles,576,Great event overall.,neutral,Twitter
+33,Bangalore,Beach Resort,Studio Pixel Photography,Setup,439,448,799,0.32,Drinks,312,Parking was an issue.,negative,Instagram
+34,Chennai,Royal Hall,Star Decorators,Stage Prep,214,351,499,0.46,Meals,83,Loved the decor and food!,neutral,Instagram
+35,Mumbai,Hotel Grand,Elite Catering,Cleanup,246,396,1499,0.95,Meals,218,Service was slow.,neutral,Twitter
+36,Hyderabad,Hotel Grand,Star Decorators,Setup,320,191,799,0.73,Drinks,576,Great event overall.,neutral,Instagram
+37,Mumbai,Royal Hall,DJ Max,Sound Check,403,178,799,0.4,Drinks,229,Loved the decor and food!,neutral,Facebook
+38,Chennai,Royal Hall,Studio Pixel Photography,Setup,226,313,799,0.56,Meals,440,Music was too loud.,negative,Facebook
+39,Mumbai,Hotel Grand,Elite Catering,Sound Check,240,356,499,0.94,Desserts,103,Excellent organization.,neutral,Instagram
+40,Hyderabad,Royal Hall,Star Decorators,Sound Check,231,351,799,0.22,Drinks,182,Loved the decor and food!,neutral,Twitter
+41,Chennai,Lotus Pavilion,DJ Max,Cleanup,358,270,1299,0.64,Drinks,330,Average experience.,positive,App Feedback
+42,Bangalore,Lotus Pavilion,Star Decorators,Setup,195,168,1499,0.44,Water Bottles,347,Excellent organization.,negative,App Feedback
+43,Mumbai,Royal Hall,Bloom Florals,Stage Prep,489,355,1499,0.35,Water Bottles,454,Music was too loud.,positive,App Feedback
+44,Bangalore,City Convention Center,Bloom Florals,Catering,134,331,799,0.39,Water Bottles,155,Parking was an issue.,negative,Facebook
+45,Mumbai,Hotel Grand,Star Decorators,Setup,281,111,1499,0.61,Water Bottles,555,Great event overall.,positive,Facebook
+46,Delhi,Hotel Grand,Studio Pixel Photography,Cleanup,115,226,1499,0.81,Meals,273,Excellent organization.,neutral,Twitter
+47,Bangalore,Lotus Pavilion,Studio Pixel Photography,Catering,316,390,499,0.57,Water Bottles,59,Parking was an issue.,positive,Twitter
+48,Delhi,City Convention Center,DJ Max,Sound Check,359,322,499,0.93,Drinks,579,Service was slow.,negative,Instagram
+49,Chennai,Royal Hall,Elite Catering,Catering,427,115,799,0.81,Desserts,374,Service was slow.,positive,Facebook
+50,Chennai,Lotus Pavilion,Elite Catering,Catering,500,199,499,0.9,Meals,304,Excellent organization.,positive,App Feedback
+51,Delhi,Beach Resort,DJ Max,Lighting,403,189,499,0.66,Desserts,441,Music was too loud.,negative,Twitter
+52,Mumbai,Beach Resort,Star Decorators,Sound Check,258,318,999,0.48,Meals,336,Loved the decor and food!,positive,Facebook
+53,Chennai,Hotel Grand,Bloom Florals,Sound Check,282,304,999,0.41,Drinks,467,Excellent organization.,negative,Twitter
+54,Delhi,Hotel Grand,Studio Pixel Photography,Sound Check,298,251,999,0.55,Drinks,74,Average experience.,neutral,Twitter
+55,Hyderabad,Royal Hall,Bloom Florals,Sound Check,274,130,799,0.36,Water Bottles,268,Average experience.,negative,App Feedback
+56,Mumbai,Royal Hall,Elite Catering,Lighting,174,216,499,0.46,Desserts,257,Great event overall.,negative,Instagram
+57,Hyderabad,Hotel Grand,DJ Max,Sound Check,227,214,1299,0.43,Water Bottles,175,Music was too loud.,negative,Instagram
+58,Hyderabad,City Convention Center,Elite Catering,Lighting,282,400,799,0.64,Meals,159,Great event overall.,positive,Facebook
+59,Chennai,City Convention Center,Studio Pixel Photography,Sound Check,270,250,1499,0.89,Drinks,128,Excellent organization.,neutral,App Feedback
+60,Bangalore,Beach Resort,Elite Catering,Sound Check,173,278,499,0.81,Desserts,176,Music was too loud.,neutral,Instagram
+61,Mumbai,Lotus Pavilion,Studio Pixel Photography,Catering,191,399,999,0.5,Meals,241,Music was too loud.,negative,App Feedback
+62,Mumbai,Hotel Grand,DJ Max,Catering,408,191,1299,0.62,Desserts,257,Parking was an issue.,negative,Facebook
+63,Hyderabad,Lotus Pavilion,DJ Max,Catering,498,405,799,0.52,Meals,163,Music was too loud.,negative,Facebook
+64,Bangalore,Lotus Pavilion,Elite Catering,Cleanup,137,191,799,0.39,Water Bottles,229,Excellent organization.,negative,Twitter
+65,Hyderabad,Royal Hall,Studio Pixel Photography,Catering,184,250,1499,0.56,Water Bottles,300,Parking was an issue.,neutral,Facebook
+66,Hyderabad,City Convention Center,Studio Pixel Photography,Sound Check,259,395,999,0.5,Meals,110,Great event overall.,neutral,App Feedback
+67,Mumbai,City Convention Center,Bloom Florals,Lighting,467,463,1299,0.4,Drinks,527,Average experience.,neutral,Facebook
+68,Delhi,Beach Resort,Star Decorators,Lighting,214,182,999,0.76,Water Bottles,360,Service was slow.,negative,Instagram
+69,Hyderabad,City Convention Center,DJ Max,Sound Check,402,447,799,0.87,Drinks,508,Parking was an issue.,negative,Instagram
+70,Delhi,Lotus Pavilion,Studio Pixel Photography,Catering,212,242,499,0.62,Desserts,420,Great event overall.,neutral,Facebook
+71,Chennai,Hotel Grand,DJ Max,Catering,292,434,499,0.65,Drinks,130,Excellent organization.,neutral,Twitter
+72,Mumbai,Royal Hall,Studio Pixel Photography,Stage Prep,223,135,1299,0.85,Meals,198,Average experience.,neutral,Facebook
+73,Bangalore,Royal Hall,Elite Catering,Setup,343,87,499,0.94,Meals,524,Great event overall.,negative,Facebook
+74,Chennai,Beach Resort,Elite Catering,Cleanup,400,213,999,0.81,Drinks,220,Average experience.,neutral,Facebook
+75,Bangalore,City Convention Center,Elite Catering,Setup,346,229,1499,0.51,Desserts,243,Music was too loud.,neutral,Twitter
+76,Hyderabad,Royal Hall,Star Decorators,Cleanup,136,472,799,0.74,Water Bottles,208,Average experience.,neutral,Twitter
+77,Bangalore,Beach Resort,Elite Catering,Cleanup,149,182,1499,0.29,Water Bottles,366,Service was slow.,positive,Facebook
+78,Delhi,Hotel Grand,Elite Catering,Lighting,425,137,799,0.94,Desserts,142,Great event overall.,neutral,App Feedback
+79,Hyderabad,Royal Hall,Studio Pixel Photography,Stage Prep,211,449,799,0.57,Water Bottles,77,Parking was an issue.,neutral,App Feedback
+80,Hyderabad,Hotel Grand,Elite Catering,Cleanup,220,230,1299,0.26,Water Bottles,483,Loved the decor and food!,negative,App Feedback
+81,Mumbai,City Convention Center,DJ Max,Stage Prep,252,252,1299,0.86,Drinks,365,Average experience.,neutral,Twitter
+82,Hyderabad,Hotel Grand,Studio Pixel Photography,Sound Check,322,389,999,0.29,Meals,147,Loved the decor and food!,negative,Twitter
+83,Chennai,Hotel Grand,Studio Pixel Photography,Setup,224,468,499,0.54,Desserts,426,Loved the decor and food!,negative,Instagram
+84,Chennai,Royal Hall,Elite Catering,Setup,352,234,999,0.45,Water Bottles,507,Parking was an issue.,neutral,App Feedback
+85,Bangalore,Hotel Grand,Studio Pixel Photography,Catering,472,352,1499,0.85,Water Bottles,294,Parking was an issue.,positive,Facebook
+86,Chennai,Beach Resort,Bloom Florals,Cleanup,345,348,1499,0.48,Desserts,52,Great event overall.,positive,Instagram
+87,Hyderabad,Hotel Grand,Star Decorators,Catering,362,158,1299,0.91,Water Bottles,430,Service was slow.,negative,Instagram
+88,Delhi,Royal Hall,Bloom Florals,Lighting,401,107,1499,0.29,Water Bottles,156,Parking was an issue.,neutral,Instagram
+89,Chennai,Lotus Pavilion,DJ Max,Sound Check,243,310,499,0.78,Desserts,72,Excellent organization.,positive,Facebook
+90,Chennai,City Convention Center,Elite Catering,Cleanup,110,207,499,0.79,Meals,262,Average experience.,negative,Twitter
+91,Mumbai,City Convention Center,Star Decorators,Catering,339,454,799,0.46,Water Bottles,332,Parking was an issue.,positive,App Feedback
+92,Bangalore,Lotus Pavilion,Elite Catering,Setup,271,212,499,0.62,Desserts,218,Parking was an issue.,neutral,Twitter
+93,Delhi,Beach Resort,Elite Catering,Setup,321,392,799,0.54,Drinks,465,Loved the decor and food!,negative,Facebook
+94,Chennai,Hotel Grand,DJ Max,Stage Prep,197,397,799,0.39,Desserts,593,Loved the decor and food!,positive,App Feedback
+95,Chennai,Hotel Grand,Studio Pixel Photography,Catering,456,87,999,0.85,Desserts,478,Average experience.,neutral,App Feedback
+96,Bangalore,Lotus Pavilion,Star Decorators,Setup,268,352,999,0.34,Desserts,420,Excellent organization.,neutral,App Feedback
+97,Bangalore,City Convention Center,Star Decorators,Lighting,131,424,1499,0.73,Meals,464,Loved the decor and food!,negative,Twitter
+98,Chennai,Royal Hall,Bloom Florals,Lighting,113,455,1299,0.51,Meals,331,Loved the decor and food!,negative,Instagram
+99,Chennai,Hotel Grand,Elite Catering,Stage Prep,499,136,499,0.41,Drinks,480,Excellent organization.,positive,Instagram
+100,Chennai,Lotus Pavilion,Elite Catering,Stage Prep,498,319,1299,0.37,Desserts,315,Service was slow.,negative,Instagram
